@@ -98,3 +98,4 @@ https://github.com/zotero/translators/blob/master/medes.js
 * use `url` instead of `doc.location.href`
 * try to use the generic attachement titles "Snapshot" and "Full Text PDF" 
 * escape periods in regexp
+* test with `getElementsByTagName` has to use the `length` because the function otherwise will evaluate to an empty array
