@@ -95,7 +95,7 @@ https://github.com/zotero/translators/blob/master/medes.js
 * Whenever possible use relative urls and not absolute urls.
 * Specify always author types, e.g. `item.creators.push( ZU.cleanAuthor(author, "author") );`
 * test for regular expressions: use `.search()` (or `.test()`) instead of `.match()`
-* The only special characters or metacharacters (which therefore have to be escaped) inside a character class are the closing bracket (]), the backslash (\), the caret (^), and the hyphen (-), e.g. `/[\^\-\]\\]/`.
+* The only special characters or metacharacters (which therefore have to be escaped) inside a character class are the closing bracket (]), the backslash (\), the caret (^), and the hyphen (-), e.g. `/[\^\-\]\\]/` but `/[?:,.!;]/`.
 * use `url` instead of `doc.location.href`
 * try to use the generic attachement titles "Snapshot" and "Full Text PDF" 
 * escape periods in regexp
