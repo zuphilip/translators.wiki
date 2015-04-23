@@ -100,3 +100,4 @@ https://github.com/zotero/translators/blob/master/medes.js
 * try to use the generic attachement titles "Snapshot" and "Full Text PDF" 
 * escape periods in regexp
 * test with `getElementsByTagName` has to use the `length` because the function otherwise will evaluate to an empty array
+* **timestamps**: It is essential to update the timestamp, that translator will work differently, i.e. to update the translators at the users. But don't need to bump timestamps for changes that don't affect translator behavior (e.g. test updates, licence information).
