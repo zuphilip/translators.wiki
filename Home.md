@@ -101,3 +101,8 @@ https://github.com/zotero/translators/blob/master/medes.js
 * escape periods in regexp
 * test with `getElementsByTagName` has to use the `length` because the function otherwise will evaluate to an empty array
 * **timestamps**: It is essential to update the timestamp, that translator will work differently, i.e. to update the translators at the users. But don't need to bump timestamps for changes that don't affect translator behavior (e.g. test updates, licence information).
+* Don't use `for each` anymore, because it is depracated. Don't use `for ... of` because it is not working in Internet Explorer and older browser. Whenever possible use a simple `for (var i=0; i<...; i++) {`.
+* Don't use `let` because it is currently only working in Firefox but not in other browsers. Use `var` instead and remember that the scope is bounded by the surrounding function, use different variable names to avoid conflicts.
+
+# Advanced Translator Coding
+* If a site uses AJAX calls, we may need to handle such asynchronous calls with `Z.monitorDOMChanges`, e.g. https://github.com/zotero/translators/commit/2b5ffc72d5136767b79f1b1131eaa976e98f441a
