@@ -15,3 +15,4 @@
    * Better: Take the corresponding node e.g. `ZU.xpath(doc, '//meta[@name="DC.type"]')` and then either use `getAttribute(.)` or the object property with `.` followed by the attribute name (e.g. here `.content`).
 * Don't use `for each` anymore, because it is depracated. Don't use `for ... of` because it is not working in Internet Explorer and older browser. Whenever possible use a simple `for (var i=0; i<...; i++) {`.
 * Don't use `let` because it is currently only working in Firefox but not in other browsers. Use `var` instead and remember that the scope is bounded by the surrounding function, use different variable names to avoid conflicts.
+* Use `encodeURI()` or `encodeURIComponent()` when creating an URL by string concatenation, see <a href="http://stackoverflow.com/questions/75980/when-are-you-supposed-to-use-escape-instead-of-encodeuri-encodeuricomponent/3608791#3608791">here</a> for more information.
