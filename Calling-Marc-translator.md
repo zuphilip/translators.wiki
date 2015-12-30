@@ -1,5 +1,5 @@
 A very simple call can be done like this:
-```
+```js
 function scrape(doc, url) {
 	//TODO adjust url here
 	var urlMarc = ZU.xpathText(doc, '//a[contains(@title, "Scarico Marc21 del record") or contains(@title, "Download Marc21 record")]/@href');
