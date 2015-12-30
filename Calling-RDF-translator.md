@@ -1,5 +1,5 @@
 A simple example
-```
+```js
 function scrape(doc, url) {
 	// TODO
 	var urlRDF = url + ".rdf";
