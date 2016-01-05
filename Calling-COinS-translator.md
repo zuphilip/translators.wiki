@@ -9,3 +9,5 @@ translator.setHandler("itemDone", function (obj, item) {
 });
 translator.translate();
 ```
+
+see https://github.com/zotero/translators/blob/778a5d46d0156280cff96a4748b33c0314a413c6/Deutsche%20Nationalbibliothek.js#L133
