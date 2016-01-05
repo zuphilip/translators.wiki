@@ -1,5 +1,6 @@
 ```js
 function scrape(doc, url) {
+	//TODO adjust the url building
 	var m = url.match(/FId=([\w\d]+)&/);
 	if (m) {
 		//e.g. http://www.fachportal-paedagogik.de/fis_bildung/suche/fis_ausg.html?FId=A18196&lart=BibTeX&Speichern=Speichern&senden_an=+E-Mail-Adresse
