@@ -1,7 +1,7 @@
 
 ## Licence block
 
-```
+```js
 /*
 	***** BEGIN LICENSE BLOCK *****
 
@@ -27,7 +27,7 @@
 ```
 ## detectWeb, getSearchResults, doWeb
 
-```
+```js
 function detectWeb(doc, url) {
 	//TODO: adjust the logic here
 	if (url.indexOf('/article/')>-1) {
