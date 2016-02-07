@@ -9,4 +9,11 @@
 
 **test:** if (ZU.xpathText(..)) {
 
-**example:** ZU.xpathText(doc, '//div[contains(@class,"textoptionsFulltext")]//a[contains(@class,"pdf")]/@href');
+**example:**
+```
+ZU.xpathText(doc, '//div[contains(@class,"textoptionsFulltext")]//a[contains(@class,"pdf")]/@href');
+```
+
+## getElementsByClassName
+
+**test:** if (doc.getElementsByClassName > 0) {
