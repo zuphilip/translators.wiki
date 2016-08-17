@@ -1,3 +1,10 @@
+## DOMParser
+
+```javascript
+var parser = new DOMParser();
+var xml = parser.parseFromString(text);
+```
+
 ## ZU.xpathText
 
 **syntax:** ZU.xpathText(<i>document</i>, <i>xpath</i>);
@@ -17,3 +24,5 @@ ZU.xpathText(doc, '//div[contains(@class,"textoptionsFulltext")]//a[contains(@cl
 ## getElementsByClassName
 
 **test:** if (doc.getElementsByClassName > 0) {
+
+
