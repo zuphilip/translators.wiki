@@ -2,7 +2,7 @@
 
 ```javascript
 var parser = new DOMParser();
-var xml = parser.parseFromString(text);
+var xml = parser.parseFromString(text, "text/html");// or "text/xml"
 ```
 
 ## ZU.xpathText
