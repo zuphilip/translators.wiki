@@ -2,6 +2,7 @@
 ### Translator template
 
 ```js
+function scrape(doc, url) {
 	var translator = Zotero.loadTranslator('web');
 	// Embedded Metadata
 	translator.setTranslator('951c027d-74ac-47d4-a107-9c3069ab7b48');
@@ -18,6 +19,7 @@
 		trans.itemType = "newspaperArticle";
 		trans.doWeb(doc, url);
 	});
+}
 ```
 
 ### Good examples of translators
