@@ -11,4 +11,6 @@
 
 **[Useful functions](Useful-functions)**
 
+**[Metadata](Metadata)**
+
 **[Common mistakes and how to avoid them](Common-mistakes-and-how-to-avoid-them)**
