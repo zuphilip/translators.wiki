@@ -59,7 +59,8 @@ If a site uses AJAX calls, we may need to handle such asynchronous calls with `Z
 
 https://forums.zotero.org/discussion/47406/the-event-zoteroitemupdated-appears-to-work-only-for-firefox
 
-**examples:**
+**examples:** Newest example and quite advanced: https://github.com/zotero/translators/blob/master/Microsoft%20Academic.js, other examples
+
 ```
 $ grep monitorDOMChanges *.js
 Bundesgesetzblatt.js:           Z.monitorDOMChanges(contentDiv, {childList: true});
