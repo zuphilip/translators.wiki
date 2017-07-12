@@ -41,7 +41,7 @@ function getSearchResults(doc, checkOnly) {
 	var items = {};
 	var found = false;
 	//TODO: adjust the xpath
-	var rows = ZU.xpath(doc, '//a[contains(@href, "/article/")]');
+	var rows = doc.querySelectorAll('h2>a.title[href*="/article/"');
 	for (var i=0; i<rows.length; i++) {
 		//TODO: check and maybe adjust
 		var href = rows[i].href;
@@ -74,7 +74,7 @@ function doWeb(doc, url) {
 }
 ```
 
-##Answer in forum
+## Answer in forum
 
 <blockquote>A translator fix is now up. Your version of Zotero will automatically update within 24hs, or you can update manually using the "Update Now" button in the "General" tab of the Zotero preferences. If you're using Standalone, restart Zotero and your browser after updating.
 
