@@ -11,15 +11,15 @@ function scrape(doc, url) {
 	translator.setHandler('itemDone', function (obj, item) {
 		//TODO adjust if needed:
 		item.section = "News";
-		//TODO adjust if needed:
-		trans.addCustomFields({
-			'twitter:description': 'abstractNote'
-		});
 		item.complete();
 	});
 
 	translator.getTranslatorObject(function(trans) {
 		trans.itemType = "newspaperArticle";
+		//TODO adjust if needed:
+		trans.addCustomFields({
+			'twitter:description': 'abstractNote'
+		});
 		trans.doWeb(doc, url);
 	});
 }
