@@ -84,6 +84,6 @@ function doWeb(doc, url) {
 
 ## Answer in forum
 
-<blockquote>A translator fix is now up. Your version of Zotero will automatically update within 24hs, or you can update manually using the "Update Now" button in the "General" tab of the Zotero preferences. If you're using Standalone, restart Zotero and your browser after updating.
+<blockquote>This is now fixed — thanks for reporting. Your Zotero Connector should auto-update within 24 hours, or you can update manually by clicking Update Translators in the Advanced pane of the Zotero Connector preferences.
 
 Any further problems let us know & thanks for reporting.</blockquote>
