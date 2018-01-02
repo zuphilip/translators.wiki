@@ -5,7 +5,7 @@
 /*
 	***** BEGIN LICENSE BLOCK *****
 
-	Copyright © 2017 Philipp Zumstein
+	Copyright © 2018 Philipp Zumstein
 	
 	This file is part of Zotero.
 
