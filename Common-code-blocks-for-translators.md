@@ -51,7 +51,7 @@ function getSearchResults(doc, checkOnly) {
 	var found = false;
 	//TODO: adjust the xpath
 	var rows = doc.querySelectorAll('h2>a.title[href*="/article/"]');
-	for (var i=0; i<rows.length; i++) {
+	for (let i = 0; i < rows.length; i++) {
 		//TODO: check and maybe adjust
 		var href = rows[i].href;
 		//TODO: check and maybe adjust
