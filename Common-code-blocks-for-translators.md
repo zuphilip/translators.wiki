@@ -41,7 +41,8 @@ function detectWeb(doc, url) {
 	//TODO: adjust the logic here
 	if (url.indexOf('/article/')>-1) {
 		return "newspaperArticle";
-	} else if (getSearchResults(doc, true)) {
+	} 
+	else if (getSearchResults(doc, true)) {
 		return "multiple";
 	}
 }
