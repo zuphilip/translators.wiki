@@ -39,7 +39,7 @@ See also https://github.com/zotero/translators/issues/1277#issuecomment-31425350
 ```js
 function detectWeb(doc, url) {
 	//TODO: adjust the logic here
-	if (url.indexOf('/article/')>-1) {
+	if (url.includes('/article/')) {
 		return "newspaperArticle";
 	} 
 	else if (getSearchResults(doc, true)) {
